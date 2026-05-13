@@ -1,0 +1,25 @@
+name: yi_ke_shuo
+description: 亦可说 - 英语学习伙伴
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  http: ^1.2.0
+  speech_to_text: ^6.6.0
+  flutter_tts: ^4.0.0
+  path_provider: ^2.1.0
+  record: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
